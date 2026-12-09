@@ -1,0 +1,329 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "d1bee1bc-3b38-54a4-b2a8-21c466b6c3ab")
+	(paper "A4")
+	(title_block
+		(title "Purrceptron main board")
+		(date "2026-09-30")
+		(rev "B")
+		(company "ECE 445")
+	)
+	(lib_symbols)
+	(text "Rails: VBUS (USB 5 V), BAT (cell), SYS (charger output), +3V3 (TPS63021), +5V (TPS61023)."
+		(exclude_from_sim no)
+		(at 20.32 30.48 0)
+		(effects
+			(font
+				(size 1.524 1.524)
+			)
+			(justify left bottom)
+		)
+		(uuid "60a11e23-73f5-5038-b609-ae81e1df1d08")
+	)
+	(text "Purrceptron main board. One page per subsystem; nets connect by label name."
+		(exclude_from_sim no)
+		(at 20.32 25.4 0)
+		(effects
+			(font
+				(size 1.524 1.524)
+			)
+			(justify left bottom)
+		)
+		(uuid "7e134aa1-a2bf-5f99-8353-e78d8819e1a6")
+	)
+	(text "Pin numbers and part values follow the Purrceptron PCB Build Sheet."
+		(exclude_from_sim no)
+		(at 20.32 35.56 0)
+		(effects
+			(font
+				(size 1.524 1.524)
+			)
+			(justify left bottom)
+		)
+		(uuid "c315f576-60ed-53b4-926e-880ad63907a1")
+	)
+	(sheet
+		(at 20.32 55.88)
+		(size 76.2 38.1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "06c34c24-6623-5288-95ad-1781c881eaf3")
+		(property "Sheetname" "Power: USB, charger, battery"
+			(at 20.32 55.1688 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "charger.kicad_sch"
+			(at 20.32 94.5688 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "purrceptron"
+				(path "/d1bee1bc-3b38-54a4-b2a8-21c466b6c3ab"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 203.2 55.88)
+		(size 76.2 38.1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "072b73a8-2952-5780-a4a6-2f1acdcf0bf3")
+		(property "Sheetname" "Control: ESP32-S3, RTC, I2C"
+			(at 203.2 55.1688 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "control.kicad_sch"
+			(at 203.2 94.5688 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "purrceptron"
+				(path "/d1bee1bc-3b38-54a4-b2a8-21c466b6c3ab"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 111.76 55.88)
+		(size 76.2 38.1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "23edca97-3100-5d55-aca9-34d58e5379fe")
+		(property "Sheetname" "Power: on/off, 3.3 V and 5 V"
+			(at 111.76 55.1688 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "regulators.kicad_sch"
+			(at 111.76 94.5688 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "purrceptron"
+				(path "/d1bee1bc-3b38-54a4-b2a8-21c466b6c3ab"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 111.76 111.76)
+		(size 76.2 38.1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "49098de1-c6b7-5e03-85e8-88a018c50662")
+		(property "Sheetname" "Expression: LED face and audio"
+			(at 111.76 111.0488 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "display_audio.kicad_sch"
+			(at 111.76 150.4488 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "purrceptron"
+				(path "/d1bee1bc-3b38-54a4-b2a8-21c466b6c3ab"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 20.32 111.76)
+		(size 76.2 38.1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "81d0c8ba-6966-5235-b579-6e4314e7d190")
+		(property "Sheetname" "Sensing: IMU and touch electrodes"
+			(at 20.32 111.0488 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "sensing.kicad_sch"
+			(at 20.32 150.4488 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "purrceptron"
+				(path "/d1bee1bc-3b38-54a4-b2a8-21c466b6c3ab"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 203.2 111.76)
+		(size 76.2 38.1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "e4ed8efe-d076-5429-8ba0-37a4a6bf574a")
+		(property "Sheetname" "Expression: motors and tail servo"
+			(at 203.2 111.0488 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "motion.kicad_sch"
+			(at 203.2 150.4488 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "purrceptron"
+				(path "/d1bee1bc-3b38-54a4-b2a8-21c466b6c3ab"
+					(page "7")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)

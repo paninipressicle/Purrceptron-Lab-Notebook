@@ -1,0 +1,9 @@
+# KiCad backups and local state
+*-backups/
+.history/
+*.kicad_prl
+fp-info-cache
+# OS and editor files
+.DS_Store
+Thumbs.db
+__pycache__/

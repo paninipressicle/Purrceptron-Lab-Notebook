@@ -1,0 +1,101 @@
+{
+ "shell": {
+  "size_mm": [
+   139.0,
+   114.0,
+   88.5
+  ],
+  "grams": 108.9,
+  "watertight": true
+ },
+ "base": {
+  "size_mm": [
+   134.5,
+   109.5,
+   21.1
+  ],
+  "grams": 38.9,
+  "watertight": true
+ },
+ "wheel": {
+  "size_mm": [
+   30.6,
+   30.6,
+   7.0
+  ],
+  "grams": 2.8,
+  "watertight": true
+ },
+ "tail": {
+  "size_mm": [
+   23.7,
+   50.4,
+   11.0
+  ],
+  "grams": 3.8,
+  "watertight": true
+ },
+ "face_bracket": {
+  "size_mm": [
+   36.0,
+   93.0,
+   8.4
+  ],
+  "grams": 5.4,
+  "watertight": true
+ },
+ "servo_clip": {
+  "size_mm": [
+   7.5,
+   14.6,
+   11.0
+  ],
+  "grams": 0.9,
+  "watertight": true
+ },
+ "usb_bezel": {
+  "size_mm": [
+   15.0,
+   34.0,
+   1.5
+  ],
+  "grams": 0.7,
+  "watertight": true
+ },
+ "plunger": {
+  "size_mm": [
+   9.0,
+   9.0,
+   33.4
+  ],
+  "grams": 0.9,
+  "watertight": true
+ },
+ "skid": {
+  "size_mm": [
+   16.0,
+   16.0,
+   9.0
+  ],
+  "grams": 1.5,
+  "watertight": true
+ },
+ "tire_TPU_optional": {
+  "size_mm": [
+   32.0,
+   32.0,
+   2.1
+  ],
+  "grams": 0.6,
+  "watertight": true
+ },
+ "fit_test": {
+  "size_mm": [
+   78.0,
+   50.0,
+   22.0
+  ],
+  "grams": 13.1,
+  "watertight": true
+ }
+}

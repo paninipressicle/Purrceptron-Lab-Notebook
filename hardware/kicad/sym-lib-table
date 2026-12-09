@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "Purrceptron")(type "KiCad")(uri "${KIPRJMOD}/purrceptron.kicad_sym")(options "")(descr "Purrceptron project symbols"))
+)
