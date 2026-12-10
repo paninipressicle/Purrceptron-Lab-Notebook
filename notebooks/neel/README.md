@@ -5,6 +5,7 @@ Role: schematic, part selection and ordering, firmware; PCB bring-up and testing
 
 Compiled December 7, 2026 from the team's dated records: chat history, file dates, the design document, the progress report, and the bring-up log. Entries marked (approximate) were dated from the weekly schedules in the progress reports and the final report: the work happened in that week, but the exact day was not recorded. Test results are the ones reported in the final report (`docs/final_report.pdf`, Appendix A); instrument settings that were not written down at the time are marked as not recorded. Weekly TA check-ins with Denghan Xiong were on Wednesdays: we met in person when we had open questions or a detail to discuss, and otherwise sent our progress by email. Each check-in entry lists the progress we reported and the open items that week; which weeks were in person and the TA's replies were not written down at the time, except where an entry notes his feedback.
 
+**AI use:** I used an AI assistant to help plan the firmware's state machine and touch classification logic, and to help debug problems during bring-up and testing. I reviewed, modified, and tested all of the resulting code on the hardware myself, and the final design decisions are my own.
 ---
 
 ## 2026-09-03 (approximate): Project idea and request for approval
